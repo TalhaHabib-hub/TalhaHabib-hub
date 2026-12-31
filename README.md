@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TalhaHabib-hub/TalhaHabib-hub/main/assets/profile.svg" alt="Talha Habib profile card" width="100%" />
+<img src="https://raw.githubusercontent.com/TalhaHabib-hub/TalhaHabib-hub/main/assets/image.png" alt="Talha Habib profile card" width="100%" />
 
 <br>
 
